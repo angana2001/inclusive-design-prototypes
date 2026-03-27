@@ -1,0 +1,2 @@
+This repository documents the research, design, and prototyping of a suite of inclusive STEM toys. The project focuses on bridging the accessibility gap for specially-abled children by shifting the designer's role from a "form-giver" to a "constraint-setter."
+The core philosophy centers on "intelligence within the object," moving away from external digital twins to prioritize direct, physical interaction and tactile feedback.
